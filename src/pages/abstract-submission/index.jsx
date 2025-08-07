@@ -25,9 +25,9 @@ const AbstractSubmission = () => {
   ];
 
   const importantDates = [
-    { event: "Abstract submission", date: "30-09-2025" },
-    { event: "Notification of the Acceptance of Abstract", date: "01-10-2025" },
-    { event: "Submission of Full Paper & Registration Fee", date: "10-10-2025" }
+    { event: "Abstract submission", date: "15-09-2025" },
+    { event: "Notification of the Acceptance of Abstract", date: "30-09-2025" },
+    { event: "Submission of Full Paper & Registration Fee", date: "20-10-2025" }
   ];
 
   return (
